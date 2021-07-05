@@ -32,3 +32,24 @@ client.connect(mqttBroker, port=1883)
 
 ## Save facial readings
 
+The original file does not save any facial reading, for our purpose the program need to save results, to create a list of results (with last 30 readings) giving program the authorized name (or unauthorized). Current progress give you the list mode.
+
+The next code read list data and give you back the mode, the program send payload using MQTT and erase the list for next cycle.
+
+```
+if len(guess) == 30:
+	guess_final = max(set(guess), key = guess.count)
+	if guess_final == "desconhecido":
+		client.publish('RAS/AIoTI/recon_face/access',"Nao Permitido")
+		client.publish('RAS/AIoTI/recon_face/id',guess_final)
+	else:
+		client.publish('RAS/AIoTI/recon_face/access',"Permitido")
+		client.publish('RAS/AIoTI/recon_face/id',guess_final)
+	guess = []
+```
+
+### Suggestions
+
+For better results from facial readings some implementations can be done, like change the way program store information
+
+## Send access information by MQTT
