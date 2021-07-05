@@ -5,6 +5,30 @@ Information about installation and how to start can be found on original program
 
 ***
 
-# Project Changes
+# Project improvements
 
-For AIoTI needs we have to alter the file "ReconFace.py" inserting the main project library [Paho-MQTT](https://pypi.org/project/paho-mqtt/). This addition enables connection with a MQTT server as a client sending payloads containing the name and access status (allowing or denying)
+* MQTT server connection (with IP address and port) as a client using [Paho-MQTT](https://pypi.org/project/paho-mqtt/)
+* Save facial readings results to grant (or not) access
+* Send access information by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
+
+## MQTT server connection
+
+For AIoTI needs we have to alter the file "ReconFace.py" inserting the main project library [Paho-MQTT](https://pypi.org/project/paho-mqtt/). This addition enables connection with a MQTT server as a client sending payloads containing the name, access status (allowing or denying).
+
+When running the file it will try to connect to server setted on beginning of code.
+```
+mqttBroker ="000.000.00.0"
+client = mqtt.Client("recon_face")
+client.will_set('RAS/AIoTI/recon_face/status', payload="Offline_inex", qos=2)
+client.connect(mqttBroker, port=1883)
+```
+
+### Initial configuration
+
+* "mqttBroker" should be inserted the MQTT broker IP address.
+* "client" identifies the client name, this name is used by broker to indentfy all the devices connected. 
+* "client.will_set" defines a message to be send will the connection (caused by program interruption)
+* "client.connect" the port need to be setted (or let standard port 1883 if you do not changes on server).
+
+## Save facial readings
+
