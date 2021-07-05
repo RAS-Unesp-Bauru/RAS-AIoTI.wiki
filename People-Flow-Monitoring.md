@@ -12,10 +12,24 @@ The following project has the purpose to monitor indoor environments in order to
 
 # How it works
 
-This project it is one of the three codes that we use to send data via a MQTT network using the [mqtt-paho](https://pypi.org/project/paho-mqtt/) library for python v3.7. 
-The main code is the 'distanciamento.py' 
+The main code is the 'distanciamento.py' in charge to start the Real Time People Counting.  
+* Real Time People Counting: Keeps a real time detection of how many people are in the monitored environment (in the camera view).  
 
-* Real Time People Counting: Keeps a real time detection of how many people are in the monitored environment(inside camera view).
+This project it is one of the three codes that we use to send data via a MQTT network using the paho-mqtt library.
+First it's necessary to set up the MQTT connection with the Broker's IP and port (in this case the Broker was a Raspberry Pi).
+
+```
+import paho.mqtt.client as mqtt
+import paho.mqtt.publish as pub
+mqttBroker ="000.000.00.0"
+client = mqtt.Client("client_name")
+client.connect(mqttBroker, port=0000)
+client.will_set('RAS/AIoTI/People_flow/status', payload="Encerrado", qos=0)
+client.publish("RAS/AIoTI/People_flow/status", "Iniciado")
+```
+
+
+
 
 # 
 
