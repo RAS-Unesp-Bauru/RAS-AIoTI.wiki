@@ -1,2 +1,3 @@
-A quick explanation about the NODE-RED usage in this project:
-Coding with NODE-RED is pretty similar to block-programming, therefore, in this section of the README of the project, we're going to explain what is called "Flow of the Project". Programming in blocks consists in, basically, linking one block of code to another, the same mecanic is used in NODE-RED, the difference is, between others, the name of the "blocks", witch would be "NODEs" in this case
+## A quick explanation about the **3D Printer Monitoring** project:
+
+The project has the purpose of verify status of a 3D Printer during the usage.
