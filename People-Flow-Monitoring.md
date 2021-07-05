@@ -2,12 +2,20 @@
 
 # Introduction
 
-The following project has the purpose to monitor indoor environments in order to detect people flow. The code was modified and simplified to attend the necessities of the students/members of IEEE Unesp Bauru. The heatmap and the video recorder were removed and just the YOLOv5's Real Time People Counting was kept.  In AIoTI project, the objective/porpouse of monitoring people flow its to has a counter of how many people pass by the student branch or how many were in the local in a specific time of the day.
+The following project has the purpose to monitor indoor environments in order to detect people flow. The original code was modified and simplified to attend the necessities of the students/members of IEEE UNESP Bauru and RAS UNESP Bauru. The heatmap and the video recorder were removed and just the YOLOv5's Real Time People Counting was kept.  In the AIoTI project, the objective/porpouse of monitoring people flow its to has a counter of how many people pass by the student branch or how many were in the local in a specific time of the day.
+
+# Project improvements
+
+* MQTT server connection (with IP address and port) as a client using [Paho-MQTT](https://pypi.org/project/paho-mqtt/)
+* Send data by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
+* Send status information by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
 
 # How it works
 
 This project it is one of the three codes that we use to send data via a MQTT network using the [mqtt-paho](https://pypi.org/project/paho-mqtt/) library for python v3.7. 
 The main code is the 'distanciamento.py' 
+
+* Real Time People Counting: Keeps a real time detection of how many people are in the monitored environment(inside camera view).
 
 # 
 
