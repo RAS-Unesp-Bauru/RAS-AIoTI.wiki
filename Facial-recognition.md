@@ -1,5 +1,5 @@
 # Original Project
-Face recognition project is an extension from [ReconhecimentoFacial2](https://github.com/lucasrs21/ReconhecimentoFacial2). The original project has the functionality to read the face using a camera connected to a device running the python program. Once you are registered in program dataset, it will be able to identify the person with certain accuracy from the neural network training.
+Face recognition project is an extension from [ReconhecimentoFacial2](https://github.com/lucasrs21/ReconhecimentoFacial2). The original project has the functionality to read the face using a camera connected to a device running the python program. Once you are registered in program dataset, it will be able to identify you with certain accuracy from the neural network training.
 
 Information about installation and how to start can be found on original program GitHub.
 
@@ -13,7 +13,7 @@ Information about installation and how to start can be found on original program
 
 ## MQTT server connection
 
-For AIoTI needs we have to alter the file "ReconFace.py" inserting the main project library [Paho-MQTT](https://pypi.org/project/paho-mqtt/). This addition enables connection with a MQTT server as a client sending payloads containing the name, access status (allowing or denying).
+For the AIoTI project needs, we have to alter the file "ReconFace.py" inserting the main project library [Paho-MQTT](https://pypi.org/project/paho-mqtt/). This addition enables connection with a MQTT server as a client sending payloads containing the name, access status (allowing or denying).
 
 When running the file it will try to connect to server setted on beginning of code.
 ```
@@ -50,7 +50,7 @@ if len(guess) == 30:
 
 ### Suggestions
 
-For better results from facial readings some implementations can be done, like change the way program store information (for now program store 30 images, and will read de mode after this 30 results). For better results using the list system, weigths (program accuracy) can be applied to all itens, this maybe give you better results.
+For better results from facial readings some implementations can be done, like change the way the program store information (for now program store 30 images, and will read de mode after this 30 results). For better results using the list system, weigths (program accuracy) can be applied to all itens, this may give you better results.
 
 ## Send access information by MQTT
 
