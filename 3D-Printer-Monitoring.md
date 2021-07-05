@@ -7,6 +7,18 @@ printer is (stopped or moving), as well as the status of the print
 informations is the real-time image capture that is analized by the
 project code.
 
-## How it works?
+## What composes the code?
 
-The algorithm
+The project code uses some common python libraries to do it work:
+OpenCV, Numpy, Datetime and Paho-MQTT.
+
+### OpenCV
+
+OpenCV is the most famous computer vision library, that enables you
+to create applications with a infrastructure focused on the machine 
+perception use in commercial products. The library has more than 2500
+optmized algorithms, making it possible to detect people, recognize
+visual patterns of interest, classify things, and a lot of other 
+actions that need informations based in the machine vision (like cameras). 
+
+![OpenCV Logo](https://github.com/opencv/opencv/wiki/logo/OpenCV_logo_white.png)
