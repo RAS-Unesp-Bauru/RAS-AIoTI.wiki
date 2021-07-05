@@ -50,6 +50,8 @@ if len(guess) == 30:
 
 ### Suggestions
 
-For better results from facial readings some implementations can be done, like change the way program store information
+For better results from facial readings some implementations can be done, like change the way program store information (for now program store 30 images, and will read de mode after this 30 results). For better results using the list system, weigths (program accuracy) can be applied to all itens, this maybe give you better results.
 
 ## Send access information by MQTT
+
+After get the list mode, the program send the payload using the MQTT broker. Node-red will use the payload to save in MySQL server database
