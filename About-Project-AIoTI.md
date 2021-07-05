@@ -9,6 +9,11 @@ One of the most attractive features of the NODE-RED is the possibility of collab
 <p align="center">
     <img src="https://i.imgur.com/00OzDEi.png">
 </p>
-(https://imgur.com/00OzDEi)
+<p align="center">
+    <img src="https://i.imgur.com/bzLVDCh.png">
+</p>
+<p align="center">
+    <img src="https://i.imgur.com/mGH3ZLm.png">
+</p>
 
 
