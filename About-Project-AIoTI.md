@@ -7,8 +7,7 @@ A Flow is a group of NODEs linked to each other that, together, generate the equ
 ## Deploy
 One of the most attractive features of the NODE-RED is the possibility of collaborative coding, however, NODE-RED does not have a real time collaborative option and, in order to share your modifications in the Flow, the button "Deploy" must be used, it will save the modifications you've made and your co-workers will be able to see what was altered in the Flow, basically the button will compile the "code" (the Flow).
 <p align="center">
-    <img src="https://imgur.com/00OzDEi">
-  </a>
+    <img src="https://i.imgur.com/00OzDEi.png">
 </p>
 (https://imgur.com/00OzDEi)
 
