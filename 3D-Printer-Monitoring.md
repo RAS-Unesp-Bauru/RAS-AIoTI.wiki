@@ -21,4 +21,4 @@ optmized algorithms, making it possible to detect people, recognize
 visual patterns of interest, classify things, and a lot of other 
 actions that need informations based in the machine vision (like cameras). 
 
-![OpenCV Logo](https://github.com/opencv/opencv/wiki/logo/OpenCV_logo_white.png)
+<img src="https://github.com/opencv/opencv/wiki/logo/OpenCV_logo_white.png" alt="OpenCV Logo" width="100px"/>
