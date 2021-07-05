@@ -1,2 +1,2 @@
 oi
-hola mis compadres
+hola amigos! -alanzoka
