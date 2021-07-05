@@ -6,5 +6,10 @@ Coding with NODE-RED is pretty similar to block-programming, therefore, in this 
 A Flow is a group of NODEs linked to each other that, together, generate the equivalent of a code, witch means that they are linked in the right way, because there is an order that different NODEs must follow to archive a successfully Deploy, 
 ## Deploy
 One of the most attractive features of the NODE-RED is the possibility of collaborative coding, however, NODE-RED does not have a real time collaborative option and, in order to share your modifications in the Flow, the button "Deploy" must be used, it will save the modifications you've made and your co-workers will be able to see what was altered in the Flow, basically the button will compile the "code" (the Flow).
+<p align="center">
+    <img src="https://imgur.com/00OzDEi">
+  </a>
+</p>
+(https://imgur.com/00OzDEi)
 
 
