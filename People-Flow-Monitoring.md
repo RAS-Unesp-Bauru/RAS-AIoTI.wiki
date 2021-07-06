@@ -7,7 +7,7 @@ The following project has the purpose to monitor indoor environments in order to
 # Project improvements
 
 * MQTT server connection (with IP address and port) as a client using [Paho-MQTT](https://pypi.org/project/paho-mqtt/)
-* Send the main data of number of people and the current time by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
+* Send the main data of number of people by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
 * Send status information of the project running by MQTT (as a payload) to be stored in MySQL database (Node-red treatment)
 
 # How it works
@@ -26,12 +26,11 @@ client = mqtt.Client("client_name")
 client.connect(mqttBroker, port=0000)
 client.will_set('RAS/AIoTI/People_flow/status', payload="Encerrado", qos=0)
 ```
-And to send the main data of number of people (det) and the current time (localtime) it is just necessary to publish in a specific topic using the following lines:
+And to send the data of number of people (det) it is just necessary to publish in a specific topic using the following lines:
 
 ```
 localtime = time.asctime(time.localtime(time.time()))
 client.publish("RAS/AIoTI/People_flow/num", len(det))
-client.publish("RAS/AIoTI/People_flow/acesso", localtime)
 ```
 
 
