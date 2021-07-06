@@ -28,5 +28,7 @@ Learn more about OpenCV [here](https://opencv.org/).
 
 <img src="https://raw.githubusercontent.com/numpy/numpy/3300c03992d963f9c571975c17ed93f17b090672/branding/logo/primary/numpylogo.svg" alt="Numpy Logo" width="200px"/>
 
-Numpy is a scientific library that provides a multidimensional array object,
-various derived objects
+Numpy is a scientific library that provides a multidimensional array object
+implementation, and lets you use operations like mathematical, logical, shape
+manipulation, basic linear algebra, basic statistical operations, and much more.
+Learn more about Numpy [here](https://numpy.org/).
