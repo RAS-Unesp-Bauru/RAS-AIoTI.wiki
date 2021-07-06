@@ -39,6 +39,3 @@ client.publish("RAS/AIoTI/People_flow/num", len(det))
 client.publish("RAS/AIoTI/People_flow/acesso", localtime)
 ```
 
-
-# 
-
