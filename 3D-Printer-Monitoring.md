@@ -14,7 +14,9 @@ OpenCV, Numpy, Datetime and Paho-MQTT.
 
 ### OpenCV
 
+
 <img src="https://github.com/opencv/opencv/wiki/logo/OpenCV_logo_white.png" alt="OpenCV Logo" width="100px"/>
+
 
 OpenCV is the most famous computer vision library, that enables you
 to create applications with a infrastructure focused on the machine 
@@ -26,7 +28,9 @@ Learn more about OpenCV [here](https://opencv.org/).
 
 ### Numpy
 
-<img src="https://raw.githubusercontent.com/numpy/numpy/3300c03992d963f9c571975c17ed93f17b090672/branding/logo/primary/numpylogo.svg" alt="Numpy Logo" width="100px"/>
+
+<img src="https://raw.githubusercontent.com/numpy/numpy/3300c03992d963f9c571975c17ed93f17b090672/branding/logo/primary/numpylogo.svg" alt="Numpy Logo" width="200px"/>
+
 
 Numpy is a scientific library that provides a multidimensional array object,
 various derived objects
