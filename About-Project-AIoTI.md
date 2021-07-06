@@ -6,9 +6,14 @@ Coding with NODE-RED is pretty similar to block-programming, therefore, in this 
 A Flow is a group of NODEs linked to each other that, together, generate the equivalent of a code, witch means that they are linked in the right way, because there is an order that different "types" of NODEs must follow to archive a successfully Deploy, the usage of the NODEs used in this project will be explained later. 
 ## Deploy
 One of the most attractive features of the NODE-RED is the possibility of collaborative coding, however, NODE-RED does not have a real time collaborative option and, in order to share your modifications in the Flow, the button "Deploy" must be used, it will save the modifications you've made and your co-workers will be able to see what was altered in the Flow, basically the button will compile the "code" (the Flow).
+# Our Flows
+In this project we used NODE-RED as a way of exchanging information between the outputs of the codes (Facial Recognition, 3D-Printer-Monitoring and People-Flow-Monitoring) and our database, the following topics consist of a detailed explanation of the flows.
+## The Recon Face Flow
+This one is referent to the code "Facial Recognition".  
 <p align="center">
     <img src="https://i.imgur.com/00OzDEi.png">
 </p>
+As you can see in the above, the flow starts with an "link in" NODE, as the name sugests, it is used to "bring" the outputs of the code Facial Recognition to NODE-RED, the next NODE is a "set.msg.topic", it is used to change the topic of the "messages" that arrive through the link in NODE to a more simplified topic, after in the flow there is an bifurcation, the NODE "function" were added in order to add the time that the outputs from the code were being writen in the database, then there is a "join" NODE, this one will join the function and set.msg.topic contends in the determinated way that is in the NODE, the "template" NODE will change the coming contends of the join NODE to the format we wanted they to be writen in the database, the "trigger" NODE will delay the contends for 1 second, and, finally, the contends will be writen in the database with the node "aioti", there are the "msg.payload" NODEs that were used to do the debugging of the flow.
 <p align="center">
     <img src="https://i.imgur.com/bzLVDCh.png">
 </p>
