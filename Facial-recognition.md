@@ -1,4 +1,9 @@
 # Original Project
+
+<p align="center">
+<img width="200" alt="face" src="https://user-images.githubusercontent.com/72429343/124671552-07a56680-de8c-11eb-86b6-10722f58be71.png">
+</p>
+
 Face recognition project is an extension from [ReconhecimentoFacial2](https://github.com/lucasrs21/ReconhecimentoFacial2). The original project has the functionality to read the face using a camera connected to a device running the python program. Once you are registered in program dataset, it will be able to identify you with certain accuracy from the neural network training.
 
 Information about installation and how to start can be found on original program GitHub.
