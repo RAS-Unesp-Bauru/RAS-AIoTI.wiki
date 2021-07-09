@@ -16,7 +16,7 @@ OpenCV, Numpy, Datetime and Paho-MQTT.
 
 <img src="https://github.com/opencv/opencv/wiki/logo/OpenCV_logo_white.png" alt="OpenCV Logo" width="100px"/>
 
-OpenCV is the most famous computer vision library, that enables you
+**OpenCV** is the most famous computer vision library, that enables you
 to create applications with a infrastructure focused on the machine 
 perception use in commercial products. The library has more than 2500
 optmized algorithms, making it possible to detect people, recognize
@@ -28,21 +28,21 @@ Learn more about OpenCV [here](https://opencv.org/).
 
 <img src="https://raw.githubusercontent.com/numpy/numpy/3300c03992d963f9c571975c17ed93f17b090672/branding/logo/primary/numpylogo.svg" alt="Numpy Logo" width="200px"/>
 
-Numpy is a scientific library that provides a multidimensional array object
+**Numpy** is a scientific library that provides a multidimensional array object
 implementation, and lets you use operations like mathematical, logical, shape
 manipulation, basic linear algebra, basic statistical operations, and much more.
 Learn more about Numpy [here](https://numpy.org/).
 
 ### Datetime
 
-Datetime is a library that allows you to manipulate dates and time. With it,
+**Datetime** is a library that allows you to manipulate dates and time. With it,
 you can obtain data like the system time, and so on.
 
 ### Paho-MQTT
 
 <img src="https://www.eclipse.org/paho/images/paho_logo_400.png" alt="Paho-MQTT Logo" width="200px">
 
-Paho is a Eclipse Foundation library that implements the MQTT protocol to use with 
+**Paho** is a Eclipse Foundation library that implements the MQTT protocol to use with 
 Python. With it, you can create a connection to some broker, send messages through 
 topics with publishing methods and receive messages with subscription methods. For more
 information about MQTT, click [here](https://mqtt.org/). And for more information
