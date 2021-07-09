@@ -54,7 +54,7 @@ First, the Paho library is used to create a connection with our broker.
 
 ~~~python
 clientMQTT = mqtt.Client()
-clientMQTT.connect(*ip*, *port*)
+clientMQTT.connect(ip, port)
 ~~~
 
 After, the OpenCV library is used to create a real-time image caption from the 
