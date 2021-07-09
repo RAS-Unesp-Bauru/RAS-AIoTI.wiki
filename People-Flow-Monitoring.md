@@ -36,7 +36,7 @@ The following code line is responsible to indicate the status of the program:
 ```
 client.publish("RAS/AIoTI/People_flow/status", "Iniciado") 
 ```
-And to send the number of people detected (data), just publish in a specific topic using the following lines:
+And to send the number of people detected (variable "det"), just publish in a specific topic using the following lines:
 
 ```
 localtime = time.asctime(time.localtime(time.time()))
