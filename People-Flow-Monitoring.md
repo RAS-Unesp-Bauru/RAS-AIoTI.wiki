@@ -1,5 +1,10 @@
 # [People Flow Monitoring](https://github.com/FabricioAmoroso/People-Flow-Monitoring)
 
+<p align="center">
+<img width="200" alt="Artboard 1LogoFluxo-Roxo" src="https://user-images.githubusercontent.com/72429343/125141658-096d6500-e0ec-11eb-8553-aaa9b29a0758.png">
+</p>
+
+
 # Introduction
 
 The following project has the purpose to monitor indoor environments in order to detect people flow. The original code was modified and simplified to attend the necessities of the students/members of IEEE UNESP Bauru and RAS UNESP Bauru. The heatmap and the video recorder were removed and just the YOLOv5's Real Time People Counting was kept.  In the AIoTI project, the objective/porpouse of monitoring people flow its to has a counter of how many people pass by the student branch or how many were in the local in a specific time of the day.
