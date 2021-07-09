@@ -1,1 +1,1 @@
-RAS UNESP BAURU - AIoTI
+Home : Adicionar textos sobre MQTT, Mosquitto (Após o MQTT) e sobre SQL; bem como uma síntese geral do projeto ai final.
