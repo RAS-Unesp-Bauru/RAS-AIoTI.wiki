@@ -63,3 +63,62 @@ printer camera.
 ~~~python
 capture = cv2.VideoCapture(0)
 ~~~
+
+From the image caption, we use a MOG2 background subtractor to obtain a frame 
+with just black and white pixels. These pixels represent the movement variation 
+based on a subtraction between the actual plane and a static plane. This image 
+information is the basis for what goes next.
+
+~~~python
+fgbg = cv2.createBackgroundSubtractorMOG2(300, 400, True)
+~~~
+
+In the sequence, to determine the state of the printer, it's necessary to verify
+the counting of white pixels and check if this value is bigger than the defined 
+threshold. If yes, the code starts a wait and check cycle, since the printer 
+usually does some pauses to move the printhead. In the case that the printer stays
+with no movement for 10 seconds (depends on your printer model), the code considers 
+the printer is paused. If more 10 seconds pass with no movement, the code considers 
+the print is done. Else, the code exits the verification cycle and keeps watching 
+the impression.
+
+~~~python
+if count <= 500:
+        
+        if flag == 0:
+            
+            time = datetime.datetime.now()
+        
+            i = int(time.second) + int(time.minute) * 60
+            
+            flag = 1
+        
+        time = datetime.datetime.now()
+        
+        n = int(time.second) + int(time.minute) * 60
+        
+        if (n - i) >= 10:
+            
+            if (n - i) >= 20:
+                s = "Over"
+                clientMQTT.publish(topic, "Over")
+                print(s)
+                break
+            
+            elif s != "Stopped":
+                s = "Stopped"
+                clientMQTT.publish(topic, "Stopped")
+                print(s)
+        
+    else:
+    
+        flag = 0   
+        
+        if s != "Moving":
+            clientMQTT.publish(topic, "Moving")
+            s = "Moving"
+            print(s)
+~~~
+
+For each status of the impression, the code sends via MQTT a message with the
+detected status (Moving, Stopped or Over).
