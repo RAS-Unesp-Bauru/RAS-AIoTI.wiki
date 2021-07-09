@@ -1,7 +1,7 @@
 # [People Flow Monitoring](https://github.com/FabricioAmoroso/People-Flow-Monitoring)
 
 <p align="center">
-<img width="200" alt="Artboard 1LogoFluxo-Roxo" src="https://user-images.githubusercontent.com/72429343/125141658-096d6500-e0ec-11eb-8553-aaa9b29a0758.png">
+<img width="300" alt="Artboard 1LogoFluxo-Roxo" src="https://user-images.githubusercontent.com/72429343/125141658-096d6500-e0ec-11eb-8553-aaa9b29a0758.png">
 </p>
 
 
