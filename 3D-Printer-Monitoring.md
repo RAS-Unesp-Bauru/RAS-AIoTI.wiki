@@ -47,3 +47,19 @@ Python. With it, you can create a connection to some broker, send messages throu
 topics with publishing methods and receive messages with subscription methods. For more
 information about MQTT, click [here](https://mqtt.org/). And for more information
 about Paho, click [here](https://www.eclipse.org/paho/).
+
+## What does the code do?
+
+First, the Paho library is used to create a connection with our broker.
+
+~~~python
+clientMQTT = mqtt.Client()
+clientMQTT.connect(*ip*, *port*)
+~~~
+
+After, the OpenCV library is used to create a real-time image caption from the 
+printer camera.
+
+~~~python
+capture = cv2.VideoCapture(0)
+~~~
