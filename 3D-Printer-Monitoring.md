@@ -40,10 +40,10 @@ you can obtain data like the system time, and so on.
 
 ### Paho-MQTT
 
-<img src="https://www.eclipse.org/paho/images/paho_logo_400.png" alt="Paho-MQTT Logo" width="100px">
+<img src="https://www.eclipse.org/paho/images/paho_logo_400.png" alt="Paho-MQTT Logo" width="200px">
 
 Paho is a Eclipse Foundation library that implements the MQTT protocol to use with 
 Python. With it, you can create a connection to some broker, send messages through 
-topics with publish methods and receive messages with subscription methods. For more
+topics with publishing methods and receive messages with subscription methods. For more
 information about MQTT, click [here](https://mqtt.org/). And for more information
 about Paho, click [here](https://www.eclipse.org/paho/).
