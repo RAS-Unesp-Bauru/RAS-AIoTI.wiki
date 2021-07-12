@@ -9,14 +9,23 @@ One of the most attractive features of the NODE-RED is the possibility of collab
 # Our Flows
 In this project we used NODE-RED as a way of exchanging information between the outputs of the codes (Facial Recognition, 3D-Printer-Monitoring and People-Flow-Monitoring) and our database, the following topics consist of a detailed explanation of the flows.
 ## The Recon Face Flow
-This one is referent to the code "Facial Recognition".  
+The image below is a print of the "code" (the flow) "Facial Recognition".  
 <p align="center">
     <img src="https://i.imgur.com/00OzDEi.png">
 </p>
-As you can see in the above, the flow starts with an "link in" NODE, as the name sugests, it is used to "bring" the outputs of the code Facial Recognition to NODE-RED, the next NODE is a "set.msg.topic", it is used to change the topic of the "messages" that arrive through the link in NODE to a more simplified topic, after in the flow there is an bifurcation, the NODE "function" were added in order to add the time that the outputs from the code were being writen in the database, then there is a "join" NODE, this one will join the function and set.msg.topic contends in the determinated way that is in the NODE, the "template" NODE will change the coming contends of the join NODE to the format we wanted they to be writen in the database, the "trigger" NODE will delay the contends for 1 second, and, finally, the contends will be writen in the database with the node "aioti", there are the "msg.payload" NODEs that were used to do the debugging of the flow.
+As you can see in the image above, the flow starts with an "link in" NODE, as the name sugests, it is used to "bring" the outputs of the code Facial Recognition to the flow in NODE-RED, the next NODE, "set.msg.topic", is a "change", it's used to change the topic of the "messages" that arrive through the link in NODE to, in our case, a more simplified topic, above the "change" NODE is an "function" NODE, witch was added in order to add the time that the outputs from the code (the ones "coming" throught the link-in NODE) were being writen in the database, then there is a "join" NODE, this one will join the "function" and "change" contends in the determinated way that is indicated in the NODE, the "template" NODE changes the coming contends of the "join" NODE to the format we wanted they to be writen in the database, the "trigger" NODE will delay the contends for 0.5 second, and, finally, the contends will be writen in the database with the node "mysql" (aioti), there are  also the "msg.payload" NODEs that were used to do the debugging of the flow.
+
+In the image is possible to see another flow, below the one explained in the paragraph above, witch uses the same "kind" of NODE and writes in the same database, the diference is, basically, it's utility, while the first flow writes about the person who is being identified, the second flow writes about the permission that has been given to that person in the database.
+
+## The People-Flow-Monitoring Flow
+The image below is a print of the "code" (the flow) "People-Flow-Monitoring".
 <p align="center">
     <img src="https://i.imgur.com/bzLVDCh.png">
 </p>
+abc
+
+## The 3D-Printer-Monitoring Flow
+The image below is a print of the "code" (the flow) "3D-Printer-Monitoring".
 <p align="center">
     <img src="https://i.imgur.com/mGH3ZLm.png">
 </p>
