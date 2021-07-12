@@ -22,7 +22,7 @@ The image below is a print of the "code" (the flow) "People-Flow-Monitoring".
 <p align="center">
     <img src="https://i.imgur.com/bzLVDCh.png">
 </p>
-As you can see, when compared with the previous wxplained flow, this one uses the same type of NODEs, therefore, we're not going to explain each one again. In the image the are two flows, the first one was used to write the number of individuals in the image anasyded by the program and the second one was used 
+As you can see, when compared with the previous explained flow, this one uses the same types of NODEs, therefore, we're not going to explain each one of them this time. In the image the are two flows, the first one was used to write the number of individuals in the image analisyded by the program and the second one was used 
 
 ## The 3D-Printer-Monitoring Flow
 The image below is a print of the "code" (the flow) "3D-Printer-Monitoring".
