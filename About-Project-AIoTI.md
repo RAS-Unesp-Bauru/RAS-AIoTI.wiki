@@ -33,7 +33,7 @@ The image below is a print of the "code" (the flow) "3D-Printer-Monitoring".
 In this flow, again, we used the same types of NODEs, the first flow is used to write the outputs of the program in the database, while the second flow is used to write the time that the program started/stopped working in the database.
 
 ## About MQTT
-The Message Queuing Telemetry Transport (MQTT) is a lightweight, publish-subscribe network protocol that transports messages between devices. The protocol usually runs over TCP/IP; however, any network protocol that provides ordered, lossless, bi-directional connections can support MQTT (in out case we used NODE-RED/Mosquitto). It is designed for connections with remote locations where a "small code footprint" is required or the network bandwidth is limited. The protocol is an open OASIS standard and an ISO recommendation (ISO/IEC 20922). 
+The Message Queuing Telemetry Transport (MQTT) is a lightweight, publish-subscribe network protocol that transports messages between devices. The protocol usually runs over TCP/IP; however, any network protocol that provides ordered, lossless, bi-directional connections can support MQTT (in out case we used Mosquitto). It is designed for connections with remote locations where a "small code footprint" is required or the network bandwidth is limited. The protocol is an open OASIS standard and an ISO recommendation (ISO/IEC 20922). 
 
 (Source: https://en.wikipedia.org/wiki/MQTT)  
 
