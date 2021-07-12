@@ -7,7 +7,7 @@
 
 # Introduction
 
-The following project has the purpose to monitor indoor environments in order to detect people flow. The original code was modified and simplified to attend the necessities of the students/members of IEEE UNESP Bauru and RAS UNESP Bauru. The heatmap and the video recorder were removed and just the YOLOv5's Real Time People Counting was kept.  In the AIoTI project, the objective/porpouse of monitoring people flow its to has a counter of how many people pass by the student branch or how many were in the local in a specific time of the day.
+The following project has the purpose of monitoring indoor environments, in order to register the people flow. The original code was modified and simplified to attend the necessities of the students/members of IEEE UNESP Bauru and RAS UNESP Bauru. The heatmap and the video recorder were removed, and only the YOLOv5's Real Time People Counting was kept.  In the AIoTI project, the objective/porpouse of monitoring people flow its to have a counter of how many people pass through the student branch room or how many were inside teh place in a specific time of the day.
 
 # Project improvements
 
@@ -17,11 +17,11 @@ The following project has the purpose to monitor indoor environments in order to
 
 # How it works
 
-The main code is the 'distanciamento.py' in charge to start the Real Time People Counting.  
-* Real Time People Counting: Keeps a real time detection of how many people are in the monitored environment (in the camera view).  
+The main code is the 'distanciamento.py', and is in charge of starting the Real Time People Counting.  
+* Real Time People Counting: Keeps a real time detection of how many people there are in the monitored environment (in the camera view).  
 
-This project it is one of the three codes that we use to send data via a MQTT network using the paho-mqtt library.
-First it's necessary to set up the MQTT connection with the Broker's IP and port (in this case the Broker was a Raspberry Pi).
+This project is one of the three codes that we use to send data via a MQTT network using the paho-mqtt library.
+First it is necessary to set up the MQTT connection with the Broker's IP and port (in this case the Broker was stationed in a Raspberry Pi).
 
 ```
 import paho.mqtt.client as mqtt
@@ -36,7 +36,7 @@ The following code line is responsible to indicate the status of the program:
 ```
 client.publish("RAS/AIoTI/People_flow/status", "Iniciado") 
 ```
-And to send the number of people detected (variable "det"), just publish in a specific topic using the following lines:
+And to send the number of detected people (variable "det"), publishing only in the specified topic using the following lines:
 
 ```
 localtime = time.asctime(time.localtime(time.time()))
