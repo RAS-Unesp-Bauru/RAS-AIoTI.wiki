@@ -8,7 +8,7 @@ A Flow is a group of NODEs linked to each other that, together, generate the equ
 One of the most attractive features of the NODE-RED is the possibility of collaborative coding, however, NODE-RED does not have a real time collaborative option and, in order to share your modifications in the Flow, the button "Deploy" must be used, it will save the modifications you've made and your co-workers will be able to see what was altered in the Flow, basically the button will compile the "code" (the Flow).
 # Our Flows
 In this project we used NODE-RED as a way of exchanging information between the outputs of the codes (Facial Recognition, 3D-Printer-Monitoring and People-Flow-Monitoring) and our database, the following topics consist of a detailed explanation of the flows.
-## The Recon Face Flow
+## The Face Recognition Flow
 The image below is a print of the "code" (the flow) "Facial Recognition".  
 <p align="center">
     <img src="https://i.imgur.com/00OzDEi.png">
