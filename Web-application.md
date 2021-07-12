@@ -3,7 +3,7 @@
 ## Website
 
 <p align="center">
-<img width="1000" alt="Artboard 1LogoFluxo-Roxo" src="https://user-images.githubusercontent.com/55408283/125369973-c8778980-e353-11eb-9405-28093aa941d4.png">
+<img width="800" alt="Artboard 1LogoFluxo-Roxo" src="https://user-images.githubusercontent.com/55408283/125369973-c8778980-e353-11eb-9405-28093aa941d4.png">
 </p>
 
 ## Objective
