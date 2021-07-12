@@ -23,12 +23,12 @@ The image below is a print of the "code" (the flow) "People-Flow-Monitoring".
 <p align="center">
     <img src="https://i.imgur.com/bzLVDCh.png">
 </p>
-As you can see, when compared with the previous explained flow, this one uses the same types of NODEs, therefore, we're not going to explain each one of them this time. In the image the are two flows, the first one was used to write the outputs of the program in the database and the second one was used to write when the program starts/stops working in the databse.
+As you can see, when compared with the previous explained flow, this one uses the same types of NODEs, therefore, we're not going to explain each one of them this time. In the image the are two flows, the first one is used to write the outputs of the program in the database and the second one is used to write when the program started/stopped working in the database.
 
 ## The 3D-Printer-Monitoring Flow
 The image below is a print of the "code" (the flow) "3D-Printer-Monitoring".
 <p align="center">
     <img src="https://i.imgur.com/mGH3ZLm.png">
 </p>
-
+In this flow, again, we used the same types of NODEs, the first flow is used to write the outputs of the program in the database, while the second flow is used to write the time that the program started/stopped working in the database.
 
