@@ -1,7 +1,7 @@
 # A brief explanation about the 3D Printer Monitoring project
 
 <p align="center">
-<img width="200" alt="impressora" src="https://user-images.githubusercontent.com/72429343/125361628-ed640080-e343-11eb-8b68-920304e59f3b.png">
+<img width="230" alt="impressora" src="https://user-images.githubusercontent.com/72429343/125361628-ed640080-e343-11eb-8b68-920304e59f3b.png">
 </p>
 
 The **3D Printer Monitoring** project has the purpose of verify the 
