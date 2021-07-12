@@ -11,7 +11,7 @@ All data generated from all programs are saved in a SQL Database stored in MySQL
 
 For each program we create two tables. The first one store program generated content like a list with the program uses and interaction time. The second table stores data for debug purposes like the starting and stopping program time, this is helpful in cases of unexpected crashes, to identify how many hours the program are not working.
 
-The first table is intended to be used in a Web application (described in next section), the second is just for internal debug information.
+The first table is intended to be used in a Web application, the second is just for internal debug information.
 
 Each table will be described in following subsections
 
