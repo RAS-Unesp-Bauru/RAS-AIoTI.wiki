@@ -1,7 +1,7 @@
 # Project Wiki Menu
 
 * [Home](https://github.com/RAS-Unesp-Bauru/RAS-IoT/wiki)
-* [About AIoTI Project](https://github.com/RAS-Unesp-Bauru/RAS-IoT/wiki/About-Project-AIoTI)
+* [Technological highlights](https://github.com/RAS-Unesp-Bauru/RAS-AIoTI/wiki/Technological-highlights)
 * [Face Recognition](https://github.com/RAS-Unesp-Bauru/RAS-IoT/wiki/Face-recognition)
 * [People Flow Monitoring](https://github.com/RAS-Unesp-Bauru/RAS-IoT/wiki/People-Flow-Monitoring)
 * [3D Printer Monitoring](https://github.com/RAS-Unesp-Bauru/RAS-IoT/wiki/3D-Printer-Monitoring)
